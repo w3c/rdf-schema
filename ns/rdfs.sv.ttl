@@ -51,9 +51,9 @@ rdfs:domain
     rdfs:comment "En domän för subjektegenskapen."@sv, "A domain of the subject property."@en .
 
 rdfs:range
-    rdfs:label "värdemängd"@sv, "range"@en ;
-    skos:prefLabel "värdemängd"@sv, "range"@en ;
-    rdfs:comment "En värdemängd för subjektegenskapen."@sv, "A range of the subject property."@en .
+    rdfs:label "omfång"@sv, "range"@en ;
+    skos:prefLabel "omfång"@sv, "range"@en ;
+    rdfs:comment "Ett omfång för subjektegenskapen."@sv, "A range of the subject property."@en .
 
 rdfs:seeAlso
     rdfs:label "se även"@sv, "seeAlso"@en ;

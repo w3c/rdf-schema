@@ -202,7 +202,7 @@ xsd:language
     rdfs:label "语言标识符"@zh, "language"@en ;
     skos:prefLabel "语言标识符"@zh, "language identifier"@en ;
     skos:altLabel "language"@en ;
-    rdfs:comment "BCP 47 规定的自然语言标识符。词法模式：[a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*。"@zh, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*."@en .
+    rdfs:comment "BCP 47 规定的自然语言标识符。词法模式：[a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*。该模式是此数据类型对词法空间和值空间的唯一约束。要验证语言标签是否符合 BCP 47，还需检查其他语法规则及适用的子标签注册要求。"@zh, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*. This pattern is the only constraint on the datatype's lexical and value spaces. Full BCP 47 validation also checks other syntax rules and applicable subtag registration requirements."@en .
 
 xsd:normalizedString
     rdfs:label "规范化字符串"@zh, "normalizedString"@en ;

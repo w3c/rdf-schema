@@ -94,7 +94,7 @@ xsd:gMonthDay
 xsd:duration
     rdfs:label "varaktighet"@sv, "duration"@en ;
     skos:prefLabel "varaktighet"@sv, "duration"@en ;
-    rdfs:comment "Tidsrymder enligt ISO 8601 (PnYnMnDTnHnMnS), icke-obligatoriskt inledande '-'. Värderymden parar ihop en månadskomponent och en sekundkomponent; enbart partiell ordning är definierad. Lexikal form: 'P', följt av år/månad/dag och icke-obligatoriskt 'T' följt av timme/minut/sekund; minst en komponent måste vara angiven; en bråkdel är endast tillåten på sekundkomponenten (t.ex. 'P3Y6M4DT12H30M5.5S', '-P15D')."@sv, "Time durations per ISO 8601 (PnYnMnDTnHnMnS), optionally with a leading '-'. Value space pairs a months component and a seconds component; only a partial order is defined. Lexical form: 'P' followed by year/month/day and optionally 'T' followed by hour/minute/second fragments; at least one component must be present; a fractional part is allowed on seconds only (e.g., 'P3Y6M4DT12H30M5.5S', '-P15D')."@en .
+    rdfs:comment "Tidsrymder enligt ISO 8601 (PnYnMnDTnHnMnS), icke-obligatoriskt inledande '-'. Värderymden parar ihop en månadskomponent och en sekundkomponent; enbart partiell ordning är definierad. Lexikal form: 'P' följt av ett eller flera fält för år, månader, dagar, timmar, minuter eller sekunder, i den ordningen. Om något fält för timmar, minuter eller sekunder finns, skrivs 'T' före det första av dessa fält. Endast sekundfältet får ha en bråkdel (t.ex. 'P3Y6M4DT12H30M5.5S', '-P15D')."@sv, "Time durations per ISO 8601 (PnYnMnDTnHnMnS), optionally with a leading '-'. Value space pairs a months component and a seconds component; only a partial order is defined. Lexical form: 'P' followed by one or more year, month, day, hour, minute, or second fields in that order. If any hour, minute, or second field is present, put 'T' before the first of those fields. Only the seconds field may have a fractional part (e.g., 'P3Y6M4DT12H30M5.5S', '-P15D')."@en .
 
 xsd:yearMonthDuration
     rdfs:label "varaktighet i år och månad"@sv, "yearMonthDuration"@en ;
@@ -202,7 +202,7 @@ xsd:language
     rdfs:label "språkkod"@sv, "language"@en ;
     skos:prefLabel "språkkod"@sv, "language identifier"@en ;
     skos:altLabel "language"@en ;
-    rdfs:comment "Identifierare för naturliga språk enligt BCP 47. Lexikalt mönster: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*."@sv, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*."@en .
+    rdfs:comment "Identifierare för naturliga språk enligt BCP 47. Lexikalt mönster: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*. Detta mönster är den enda begränsningen för datatypens lexikala rymd och värderymd. Fullständig validering enligt BCP 47 kontrollerar även andra syntaxregler och tillämpliga krav på registrering av undertaggar."@sv, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*. This pattern is the only constraint on the datatype's lexical and value spaces. Full BCP 47 validation also checks other syntax rules and applicable subtag registration requirements."@en .
 
 xsd:normalizedString
     rdfs:label "normaliserad sträng"@sv, "normalizedString"@en ;

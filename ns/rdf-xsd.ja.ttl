@@ -202,7 +202,7 @@ xsd:language
     rdfs:label "言語識別子"@ja, "language"@en ;
     skos:prefLabel "言語識別子"@ja, "language identifier"@en ;
     skos:altLabel "language"@en ;
-    rdfs:comment "BCP 47による自然言語識別子。字句パターン：[a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*。"@ja, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*."@en .
+    rdfs:comment "BCP 47による自然言語識別子。字句パターン：[a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*。このパターンは、このデータ型の字句空間と値空間に対する唯一の制約です。BCP 47の完全な検証では、その他の構文規則と、該当するサブタグの登録要件も確認します。"@ja, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*. This pattern is the only constraint on the datatype's lexical and value spaces. Full BCP 47 validation also checks other syntax rules and applicable subtag registration requirements."@en .
 
 xsd:normalizedString
     rdfs:label "正規化された文字列"@ja, "normalizedString"@en ;

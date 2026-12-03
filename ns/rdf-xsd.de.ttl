@@ -94,7 +94,7 @@ xsd:gMonthDay
 xsd:duration
     rdfs:label "Dauer"@de, "duration"@en ;
     skos:prefLabel "Dauer"@de, "duration"@en ;
-    rdfs:comment "Zeitdauern gemäß ISO 8601 (PnYnMnDTnHnMnS), optional mit führendem '-'. Der Werteraum bildet Paare aus einer Monats- und einer Sekundenkomponente; nur eine partielle Ordnung ist definiert. Lexikalische Form: 'P', gefolgt von Jahres-/Monats-/Tagesangaben und optional 'T', gefolgt von Stunden-/Minuten-/Sekundenangaben; mindestens eine Komponente muss vorhanden sein; Nachkommastellen sind nur bei Sekunden zulässig (z. B. 'P3Y6M4DT12H30M5.5S', '-P15D')."@de, "Time durations per ISO 8601 (PnYnMnDTnHnMnS), optionally with a leading '-'. Value space pairs a months component and a seconds component; only a partial order is defined. Lexical form: 'P' followed by year/month/day and optionally 'T' followed by hour/minute/second fragments; at least one component must be present; a fractional part is allowed on seconds only (e.g., 'P3Y6M4DT12H30M5.5S', '-P15D')."@en .
+    rdfs:comment "Zeitdauern gemäß ISO 8601 (PnYnMnDTnHnMnS), optional mit führendem '-'. Der Werteraum bildet Paare aus einer Monats- und einer Sekundenkomponente; nur eine partielle Ordnung ist definiert. Lexikalische Form: 'P', gefolgt von einem oder mehreren Feldern für Jahre, Monate, Tage, Stunden, Minuten oder Sekunden in dieser Reihenfolge. Wenn ein Stunden-, Minuten- oder Sekundenfeld vorhanden ist, steht 'T' vor dem ersten dieser Felder. Nur das Sekundenfeld darf Nachkommastellen enthalten (z. B. 'P3Y6M4DT12H30M5.5S', '-P15D')."@de, "Time durations per ISO 8601 (PnYnMnDTnHnMnS), optionally with a leading '-'. Value space pairs a months component and a seconds component; only a partial order is defined. Lexical form: 'P' followed by one or more year, month, day, hour, minute, or second fields in that order. If any hour, minute, or second field is present, put 'T' before the first of those fields. Only the seconds field may have a fractional part (e.g., 'P3Y6M4DT12H30M5.5S', '-P15D')."@en .
 
 xsd:yearMonthDuration
     rdfs:label "Dauer in Jahren und Monaten"@de, "yearMonthDuration"@en ;
@@ -202,7 +202,7 @@ xsd:language
     rdfs:label "Sprachbezeichner"@de, "language"@en ;
     skos:prefLabel "Sprachbezeichner"@de, "language identifier"@en ;
     skos:altLabel "language"@en ;
-    rdfs:comment "Bezeichner natürlicher Sprachen gemäß BCP 47. Lexikalisches Muster: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*."@de, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*."@en .
+    rdfs:comment "Bezeichner natürlicher Sprachen gemäß BCP 47. Lexikalisches Muster: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*. Dieses Muster ist die einzige Einschränkung des lexikalischen Raums und des Werteraums dieses Datentyps. Die vollständige Validierung nach BCP 47 prüft auch weitere Syntaxregeln und die jeweils geltenden Registrierungsanforderungen für Subtags."@de, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*. This pattern is the only constraint on the datatype's lexical and value spaces. Full BCP 47 validation also checks other syntax rules and applicable subtag registration requirements."@en .
 
 xsd:normalizedString
     rdfs:label "normalisierter String"@de, "normalizedString"@en ;

@@ -202,7 +202,7 @@ xsd:language
     rdfs:label "언어 식별자"@ko, "language"@en ;
     skos:prefLabel "언어 식별자"@ko, "language identifier"@en ;
     skos:altLabel "language"@en ;
-    rdfs:comment "BCP 47에 따른 자연어 식별자입니다. 어휘 패턴: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*입니다."@ko, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*."@en .
+    rdfs:comment "BCP 47에 따른 자연어 식별자입니다. 어휘 패턴: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*입니다. 이 패턴은 이 데이터형의 어휘 공간과 값 공간에 대한 유일한 제약입니다. 완전한 BCP 47 검증에서는 다른 구문 규칙과 적용되는 하위 태그 등록 요건도 확인합니다."@ko, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*. This pattern is the only constraint on the datatype's lexical and value spaces. Full BCP 47 validation also checks other syntax rules and applicable subtag registration requirements."@en .
 
 xsd:normalizedString
     rdfs:label "정규화된 문자열"@ko, "normalizedString"@en ;

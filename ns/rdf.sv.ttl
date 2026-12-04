@@ -4,6 +4,11 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    dcterms:hasVersion <http://www.w3.org/1999/02/22-rdf-syntax-ns.de> ,
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns.en> ,
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns.fr> ,
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns.pl> ,
+      <http://www.w3.org/1999/02/22-rdf-syntax-ns.zh> ;
     dcterms:title "RDF-begreppsvokabulären (RDF)"@sv, "The RDF Concepts Vocabulary (RDF)"@en ;
     dcterms:description "Detta är RDF-schemat för RDF-vokabulärens termer i RDF-namnrymden, så som de definieras av RDF 1.1 Concepts."@sv, "This is the RDF Schema for the RDF vocabulary terms in the RDF Namespace, defined in RDF 1.1 Concepts."@en .
 

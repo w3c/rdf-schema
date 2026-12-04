@@ -3,6 +3,11 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 <http://www.w3.org/2000/01/rdf-schema#>
+    dcterms:hasVersion <http://www.w3.org/2000/01/rdf-schema.de> ,
+      <http://www.w3.org/2000/01/rdf-schema.en> ,
+      <http://www.w3.org/2000/01/rdf-schema.fr> ,
+      <http://www.w3.org/2000/01/rdf-schema.pl> ,
+      <http://www.w3.org/2000/01/rdf-schema.zh> ;
     dcterms:title "RDF Schema-vokabulären (RDFS)"@sv, "The RDF Schema vocabulary (RDFS)"@en .
 
 rdfs:Resource

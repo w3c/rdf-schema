@@ -4,6 +4,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 <http://www.w3.org/2001/XMLSchema#>
+    dcterms:license <https://www.w3.org/copyright/software-license-2023/> ;
     dcterms:title "Types de données XSD en RDF"@fr, "RDF XSD datatypes"@en ;
     dcterms:description "Ce fichier décrit les types de données XML Schema utilisés dans RDF."@fr, "This file is a description of the XML Schema datatypes used in RDF"@en .
 

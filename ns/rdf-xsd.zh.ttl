@@ -4,6 +4,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 <http://www.w3.org/2001/XMLSchema#>
+    dcterms:license <https://www.w3.org/copyright/software-license-2023/> ;
     dcterms:title "RDF XSD 数据类型"@zh, "RDF XSD datatypes"@en ;
     dcterms:description "此文件描述 RDF 中使用的 XML Schema 数据类型。"@zh, "This file is a description of the XML Schema datatypes used in RDF"@en .
 

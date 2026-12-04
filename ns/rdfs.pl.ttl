@@ -2,6 +2,8 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
+<> dcterms:license <https://www.w3.org/copyright/software-license-2023/> .
+
 <http://www.w3.org/2000/01/rdf-schema#>
     dcterms:title "Słownik RDF Schema (RDFS)"@pl, "The RDF Schema vocabulary (RDFS)"@en .
 

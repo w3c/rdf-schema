@@ -3,6 +3,8 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
+<> dcterms:license <https://www.w3.org/copyright/software-license-2023/> .
+
 <http://www.w3.org/1999/02/22-rdf-syntax-ns#> a owl:Ontology ;
 	dcterms:title "The RDF Concepts Vocabulary (RDF)" ;
 	dcterms:date "2019-12-16" ;

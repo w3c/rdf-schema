@@ -3,6 +3,8 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
+<> dcterms:license <https://www.w3.org/copyright/software-license-2023/> .
+
 <http://www.w3.org/2001/XMLSchema#>
     dcterms:title "Types de données XSD en RDF"@fr, "RDF XSD datatypes"@en ;
     dcterms:description "Ce fichier décrit les types de données XML Schema utilisés dans RDF."@fr, "This file is a description of the XML Schema datatypes used in RDF"@en .

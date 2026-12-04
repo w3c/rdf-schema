@@ -4,6 +4,8 @@
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
 @prefix dcterms:   <http://purl.org/dc/terms/> .
 
+<> dcterms:license <https://www.w3.org/copyright/software-license-2023/> .
+
 <http://www.w3.org/2001/XMLSchema#> a owl:Ontology ;
   dcterms:title "RDF XSD datatypes" ;
   dcterms:date "2025-09-08" ;

@@ -3,9 +3,8 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
-<> dcterms:license <https://www.w3.org/copyright/software-license-2023/> .
-
 <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    dcterms:license <https://www.w3.org/copyright/software-license-2023/> ;
     dcterms:title "RDF 概念词汇表（RDF）"@zh, "The RDF Concepts Vocabulary (RDF)"@en ;
     dcterms:description "这是 RDF 命名空间中 RDF 词汇术语的 RDF Schema，这些术语定义于 RDF 1.1 概念。"@zh, "This is the RDF Schema for the RDF vocabulary terms in the RDF Namespace, defined in RDF 1.1 Concepts."@en .
 

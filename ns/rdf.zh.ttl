@@ -4,11 +4,6 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-    dcterms:hasVersion <http://www.w3.org/1999/02/22-rdf-syntax-ns.de> ,
-      <http://www.w3.org/1999/02/22-rdf-syntax-ns.en> ,
-      <http://www.w3.org/1999/02/22-rdf-syntax-ns.fr> ,
-      <http://www.w3.org/1999/02/22-rdf-syntax-ns.pl> ,
-      <http://www.w3.org/1999/02/22-rdf-syntax-ns.sv> ;
     dcterms:title "RDF 概念词汇表（RDF）"@zh, "The RDF Concepts Vocabulary (RDF)"@en ;
     dcterms:description "这是 RDF 命名空间中 RDF 词汇术语的 RDF Schema，这些术语定义于 RDF 1.1 概念。"@zh, "This is the RDF Schema for the RDF vocabulary terms in the RDF Namespace, defined in RDF 1.1 Concepts."@en .
 

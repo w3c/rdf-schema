@@ -3,6 +3,15 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
+<http://www.w3.org/1999/02/22-rdf-syntax-ns>
+  dcterms:subject <http://www.w3.org/1999/02/22-rdf-syntax-ns#> ;
+  dcterms:hasVersion <http://www.w3.org/1999/02/22-rdf-syntax-ns.de> ,
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns.en> ,
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns.fr> ,
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns.pl> ,
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns.sv> ,
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns.zh> .
+
 <http://www.w3.org/1999/02/22-rdf-syntax-ns#> a owl:Ontology ;
 	dcterms:title "The RDF Concepts Vocabulary (RDF)" ;
 	dcterms:date "2019-12-16" ;

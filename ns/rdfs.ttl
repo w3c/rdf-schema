@@ -3,6 +3,15 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
+<http://www.w3.org/2000/01/rdf-schema>
+  dcterms:subject <http://www.w3.org/2000/01/rdf-schema#> ;
+  dcterms:hasVersion <http://www.w3.org/2000/01/rdf-schema.de> ,
+    <http://www.w3.org/2000/01/rdf-schema.en> ,
+    <http://www.w3.org/2000/01/rdf-schema.fr> ,
+    <http://www.w3.org/2000/01/rdf-schema.pl> ,
+    <http://www.w3.org/2000/01/rdf-schema.sv> ,
+    <http://www.w3.org/2000/01/rdf-schema.zh> .
+
 <http://www.w3.org/2000/01/rdf-schema#> a owl:Ontology ;
 	dcterms:title "The RDF Schema vocabulary (RDFS)" .
 

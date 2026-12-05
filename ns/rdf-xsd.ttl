@@ -4,6 +4,15 @@
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
 @prefix dcterms:   <http://purl.org/dc/terms/> .
 
+<https://w3c.github.io/rdf-schema/ns/rdf-xsd.ttl>
+  dcterms:subject <http://www.w3.org/2001/XMLSchema#> ;
+  dcterms:hasVersion <https://w3c.github.io/rdf-schema/ns/rdf-xsd.de.ttl> ,
+    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.en.ttl> ,
+    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.fr.ttl> ,
+    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.pl.ttl> ,
+    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.sv.ttl> ,
+    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.zh.ttl> .
+
 <http://www.w3.org/2001/XMLSchema#> a owl:Ontology ;
   dcterms:title "RDF XSD datatypes" ;
   dcterms:date "2025-09-08" ;

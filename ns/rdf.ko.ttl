@@ -10,19 +10,19 @@
 rdf:HTML
     rdfs:label "HTML"@ko, "HTML"@en ;
     skos:prefLabel "HTML"@ko, "HTML"@en ;
-    rdfs:comment "HTML 콘텐츠 조각을 저장하는 RDF 리터럴의 데이터형입니다."@ko, "The datatype of RDF literals storing fragments of HTML content"@en .
+    rdfs:comment "HTML 콘텐츠 조각을 저장하는 RDF 리터럴의 데이터타입입니다."@ko, "The datatype of RDF literals storing fragments of HTML content"@en .
 
 rdf:langString
     rdfs:label "언어 태그가 붙은 문자열"@ko, "langString"@en ;
     skos:prefLabel "언어 태그가 붙은 문자열"@ko, "language-tagged string"@en ;
     skos:altLabel "langString"@en ;
-    rdfs:comment "언어 태그가 붙은 문자열 값의 데이터형입니다."@ko, "The datatype of language-tagged string values"@en .
+    rdfs:comment "언어 태그가 붙은 문자열 값의 데이터타입입니다."@ko, "The datatype of language-tagged string values"@en .
 
 rdf:dirLangString
     rdfs:label "방향성이 있는 언어 태그가 붙은 문자열"@ko, "dirLangString"@en ;
     skos:prefLabel "방향성이 있는 언어 태그가 붙은 문자열"@ko, "directional language-tagged string"@en ;
     skos:altLabel "dirLangString"@en ;
-    rdfs:comment "언어 태그와 기본 방향('ltr' 또는 'rtl')을 포함하는, 방향성이 있는 언어 태그가 붙은 문자열 값의 데이터형입니다."@ko, "The datatype of directional language-tagged string values, which includes a language tag and a base direction (either 'ltr' or 'rtl')"@en .
+    rdfs:comment "언어 태그와 기본 방향('ltr' 또는 'rtl')을 포함하는, 방향성이 있는 언어 태그가 붙은 문자열 값의 데이터타입입니다."@ko, "The datatype of directional language-tagged string values, which includes a language tag and a base direction (either 'ltr' or 'rtl')"@en .
 
 rdf:PlainLiteral
     rdfs:label "일반 리터럴"@ko, "PlainLiteral"@en ;
@@ -116,12 +116,12 @@ rdf:XMLLiteral
     rdfs:label "XML 리터럴"@ko, "XMLLiteral"@en ;
     skos:prefLabel "XML 리터럴"@ko, "XML literal"@en ;
     skos:altLabel "XMLLiteral"@en ;
-    rdfs:comment "XML 리터럴 값의 데이터형입니다."@ko, "The datatype of XML literal values."@en .
+    rdfs:comment "XML 리터럴 값의 데이터타입입니다."@ko, "The datatype of XML literal values."@en .
 
 rdf:JSON
     rdfs:label "JSON"@ko, "JSON"@en ;
     skos:prefLabel "JSON"@ko, "JSON"@en ;
-    rdfs:comment "JSON 콘텐츠를 저장하는 RDF 리터럴의 데이터형입니다."@ko, "The datatype of RDF literals storing JSON content."@en .
+    rdfs:comment "JSON 콘텐츠를 저장하는 RDF 리터럴의 데이터타입입니다."@ko, "The datatype of RDF literals storing JSON content."@en .
 
 rdf:CompoundLiteral
     rdfs:label "복합 리터럴"@ko, "CompoundLiteral"@en ;

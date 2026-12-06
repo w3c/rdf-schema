@@ -59,7 +59,7 @@ rdfs:seeAlso
     rdfs:label "참조"@ko, "seeAlso"@en ;
     skos:prefLabel "참조"@ko, "see also"@en ;
     skos:altLabel "seeAlso"@en ;
-    rdfs:comment "주어 리소스에 대한 추가 정보입니다."@ko, "Further information about the subject resource."@en .
+    rdfs:comment "주어 리소스에 관한 추가 정보를 제공할 수 있는 리소스를 나타냅니다."@ko, "Further information about the subject resource."@en .
 
 rdfs:isDefinedBy
     rdfs:label "에 의해 정의된다"@ko, "isDefinedBy"@en ;
@@ -71,19 +71,19 @@ rdfs:Literal
     rdfs:label "리터럴"@ko, "Literal"@en ;
     skos:prefLabel "리터럴"@ko, "literal"@en ;
     skos:altLabel "Literal"@en ;
-    rdfs:comment "텍스트 문자열과 정수 같은 리터럴 값의 클래스입니다."@ko, "The class of literal values, eg. textual strings and integers."@en .
+    rdfs:comment "텍스트 문자열과 정수 같은 리터럴 값들의 클래스입니다."@ko, "The class of literal values, eg. textual strings and integers."@en .
 
 rdfs:Container
     rdfs:label "컨테이너"@ko, "Container"@en ;
     skos:prefLabel "컨테이너"@ko, "container"@en ;
     skos:altLabel "Container"@en ;
-    rdfs:comment "RDF 컨테이너의 클래스입니다."@ko, "The class of RDF containers."@en .
+    rdfs:comment "RDF 컨테이너들의 클래스입니다."@ko, "The class of RDF containers."@en .
 
 rdfs:ContainerMembershipProperty
     rdfs:label "컨테이너 멤버십 속성"@ko, "ContainerMembershipProperty"@en ;
     skos:prefLabel "컨테이너 멤버십 속성"@ko, "container membership property"@en ;
     skos:altLabel "ContainerMembershipProperty"@en ;
-    rdfs:comment "컨테이너 멤버십 속성 rdf:_1, rdf:_2, ...의 클래스이며, 이들은 모두 'member'의 하위 속성입니다."@ko, "The class of container membership properties, rdf:_1, rdf:_2, ..., all of which are sub-properties of 'member'."@en .
+    rdfs:comment "RDF 컨테이너의 구성원을 나타내는 속성들(rdf:_1, rdf:_2, ...)의 클래스이며, 이들은 모두 'member'의 하위 속성입니다."@ko, "The class of container membership properties, rdf:_1, rdf:_2, ..., all of which are sub-properties of 'member'."@en .
 
 rdfs:member
     rdfs:label "멤버"@ko, "member"@en ;
@@ -91,7 +91,7 @@ rdfs:member
     rdfs:comment "주어 리소스의 멤버입니다."@ko, "A member of the subject resource."@en .
 
 rdfs:Datatype
-    rdfs:label "데이터형"@ko, "Datatype"@en ;
-    skos:prefLabel "데이터형"@ko, "datatype"@en ;
+    rdfs:label "데이터타입"@ko, "Datatype"@en ;
+    skos:prefLabel "데이터타입"@ko, "datatype"@en ;
     skos:altLabel "Datatype"@en ;
-    rdfs:comment "RDF 데이터형의 클래스입니다."@ko, "The class of RDF datatypes."@en .
+    rdfs:comment "RDF 데이터타입들의 클래스입니다."@ko, "The class of RDF datatypes."@en .

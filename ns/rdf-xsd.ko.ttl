@@ -4,8 +4,8 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 <http://www.w3.org/2001/XMLSchema#>
-    dcterms:title "RDF XSD 데이터형"@ko, "RDF XSD datatypes"@en ;
-    dcterms:description "이 파일은 RDF에서 사용하는 XML Schema 데이터형을 설명합니다."@ko, "This file is a description of the XML Schema datatypes used in RDF"@en .
+    dcterms:title "RDF XSD 데이터타입"@ko, "RDF XSD datatypes"@en ;
+    dcterms:description "이 파일은 RDF에서 사용하는 XML Schema 데이터타입을 설명합니다."@ko, "This file is a description of the XML Schema datatypes used in RDF"@en .
 
 xsd:string
     rdfs:label "문자열"@ko, "string"@en ;
@@ -31,13 +31,13 @@ xsd:double
     rdfs:label "64비트 부동소수점 수"@ko, "double"@en ;
     skos:prefLabel "64비트 부동소수점 수"@ko, "64-bit floating-point number"@en ;
     skos:altLabel "double"@en ;
-    rdfs:comment "IEEE 754 64비트 부동소수점 수입니다. 어휘 형식은 십진 표기법 또는 과학적 표기법을 사용하며 선행 부호와 지수는 선택 사항입니다. 특수 토큰 'INF', '+INF', '-INF', 'NaN'이 허용됩니다. '+0'과 '-0'은 서로 다른 어휘 형식입니다. 어휘 형식에서 값으로의 매핑은 이 데이터형과 그 정밀도에 따라 다릅니다. 어휘 형식(정규식 스타일): (\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)? |(\\+|-)?INF|NaN."@ko, "IEEE 754 64-bit floating-point numbers. Lexical forms use decimal or scientific notation with optional leading sign and exponent; special tokens 'INF', '+INF', '-INF', and 'NaN' are permitted; '+0' and '-0' are distinct lexical forms. Mapping from lexical forms to values is specific to this datatype and its precision. Lexical form (regex-style): (\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)? |(\\+|-)?INF|NaN."@en .
+    rdfs:comment "IEEE 754 64비트 부동소수점 수입니다. 어휘 형식은 십진 표기법 또는 과학적 표기법을 사용하며 선행 부호와 지수는 선택 사항입니다. 특수 토큰 'INF', '+INF', '-INF', 'NaN'이 허용됩니다. '+0'과 '-0'은 서로 다른 어휘 형식입니다. 어휘 형식에서 값으로의 매핑은 이 데이터타입과 그 정밀도에 따라 다릅니다. 어휘 형식(정규식 스타일): (\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)? |(\\+|-)?INF|NaN."@ko, "IEEE 754 64-bit floating-point numbers. Lexical forms use decimal or scientific notation with optional leading sign and exponent; special tokens 'INF', '+INF', '-INF', and 'NaN' are permitted; '+0' and '-0' are distinct lexical forms. Mapping from lexical forms to values is specific to this datatype and its precision. Lexical form (regex-style): (\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)? |(\\+|-)?INF|NaN."@en .
 
 xsd:float
     rdfs:label "32비트 부동소수점 수"@ko, "float"@en ;
     skos:prefLabel "32비트 부동소수점 수"@ko, "32-bit floating-point number"@en ;
     skos:altLabel "float"@en ;
-    rdfs:comment "IEEE 754 32비트 부동소수점 수입니다. 어휘 형식은 십진 표기법 또는 과학적 표기법을 사용하며 선행 부호와 지수는 선택 사항입니다. 특수 토큰 'INF', '+INF', '-INF', 'NaN'이 허용됩니다. '+0'과 '-0'은 서로 다른 어휘 형식입니다. 어휘 형식에서 값으로의 매핑은 이 데이터형과 그 정밀도에 따라 다릅니다. 어휘 형식(정규식 스타일): (\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)? |(\\+|-)?INF|NaN."@ko, "IEEE 754 32-bit floating-point numbers. Lexical forms use decimal or scientific notation with optional leading sign and exponent; special tokens 'INF', '+INF', '-INF', and 'NaN' are permitted; '+0' and '-0' are distinct lexical forms. Mapping from lexical forms to values is specific to this datatype and its precision. Lexical form (regex-style): (\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)? |(\\+|-)?INF|NaN."@en .
+    rdfs:comment "IEEE 754 32비트 부동소수점 수입니다. 어휘 형식은 십진 표기법 또는 과학적 표기법을 사용하며 선행 부호와 지수는 선택 사항입니다. 특수 토큰 'INF', '+INF', '-INF', 'NaN'이 허용됩니다. '+0'과 '-0'은 서로 다른 어휘 형식입니다. 어휘 형식에서 값으로의 매핑은 이 데이터타입과 그 정밀도에 따라 다릅니다. 어휘 형식(정규식 스타일): (\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)? |(\\+|-)?INF|NaN."@ko, "IEEE 754 32-bit floating-point numbers. Lexical forms use decimal or scientific notation with optional leading sign and exponent; special tokens 'INF', '+INF', '-INF', and 'NaN' are permitted; '+0' and '-0' are distinct lexical forms. Mapping from lexical forms to values is specific to this datatype and its precision. Lexical form (regex-style): (\\+|-)?([0-9]+(\\.[0-9]*)?|\\.[0-9]+)([Ee](\\+|-)?[0-9]+)? |(\\+|-)?INF|NaN."@en .
 
 xsd:date
     rdfs:label "날짜"@ko, "date"@en ;
@@ -202,7 +202,7 @@ xsd:language
     rdfs:label "언어 식별자"@ko, "language"@en ;
     skos:prefLabel "언어 식별자"@ko, "language identifier"@en ;
     skos:altLabel "language"@en ;
-    rdfs:comment "BCP 47에 따른 자연어 식별자입니다. 어휘 패턴: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*입니다. 이 패턴은 이 데이터형의 어휘 공간과 값 공간에 대한 유일한 제약입니다. 완전한 BCP 47 검증에서는 다른 구문 규칙과 적용되는 하위 태그 등록 요건도 확인합니다."@ko, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*. This pattern is the only constraint on the datatype's lexical and value spaces. Full BCP 47 validation also checks other syntax rules and applicable subtag registration requirements."@en .
+    rdfs:comment "BCP 47에 따른 자연어 식별자입니다. 어휘 패턴: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*입니다. 이 패턴은 이 데이터타입의 어휘 공간과 값 공간에 대한 유일한 제약입니다. 완전한 BCP 47 검증에서는 다른 구문 규칙과 적용되는 하위 태그 등록 요건도 확인합니다."@ko, "Natural language identifiers per BCP 47. Lexical pattern: [a-zA-Z]{1,8}(-[a-zA-Z0-9]{1,8})*. This pattern is the only constraint on the datatype's lexical and value spaces. Full BCP 47 validation also checks other syntax rules and applicable subtag registration requirements."@en .
 
 xsd:normalizedString
     rdfs:label "정규화된 문자열"@ko, "normalizedString"@en ;

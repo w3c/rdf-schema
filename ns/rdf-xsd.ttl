@@ -7,7 +7,20 @@
 <http://www.w3.org/2001/XMLSchema#> a owl:Ontology ;
   dcterms:title "RDF XSD datatypes" ;
   dcterms:date "2025-09-08" ;
-  dcterms:description "This file is a description of the XML Schema datatypes used in RDF" .
+  dcterms:description "This file is a description of the XML Schema datatypes used in RDF" ;
+  rdfs:seeAlso <https://www.w3.org/ns/rdf/rdf-xsd-l10n.de> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.en> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.fr> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.pl> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.sv> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.zh> .
+
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.de> dcterms:language "de"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.en> dcterms:language "en"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.fr> dcterms:language "fr"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.pl> dcterms:language "pl"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.sv> dcterms:language "sv"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.zh> dcterms:language "zh"^^xsd:language .
 
 xsd:string a rdfs:Datatype ;
   rdfs:isDefinedBy <https://www.w3.org/TR/xmlschema11-2/#string> ;

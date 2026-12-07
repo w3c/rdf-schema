@@ -2,9 +2,23 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <http://www.w3.org/2000/01/rdf-schema#> a owl:Ontology ;
-	dcterms:title "The RDF Schema vocabulary (RDFS)" .
+	dcterms:title "The RDF Schema vocabulary (RDFS)" ;
+	rdfs:seeAlso <https://www.w3.org/ns/rdf/rdfs-l10n.de> ,
+	  <https://www.w3.org/ns/rdf/rdfs-l10n.en> ,
+	  <https://www.w3.org/ns/rdf/rdfs-l10n.fr> ,
+	  <https://www.w3.org/ns/rdf/rdfs-l10n.pl> ,
+	  <https://www.w3.org/ns/rdf/rdfs-l10n.sv> ,
+	  <https://www.w3.org/ns/rdf/rdfs-l10n.zh> .
+
+<https://www.w3.org/ns/rdf/rdfs-l10n.de> dcterms:language "de"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdfs-l10n.en> dcterms:language "en"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdfs-l10n.fr> dcterms:language "fr"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdfs-l10n.pl> dcterms:language "pl"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdfs-l10n.sv> dcterms:language "sv"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdfs-l10n.zh> dcterms:language "zh"^^xsd:language .
 
 rdfs:Resource a rdfs:Class ;
 	rdfs:isDefinedBy <http://www.w3.org/2000/01/rdf-schema#> ;

@@ -16,13 +16,13 @@ rdf:langString
     rdfs:label "언어 태그가 붙은 문자열"@ko, "langString"@en ;
     skos:prefLabel "언어 태그가 붙은 문자열"@ko, "language-tagged string"@en ;
     skos:altLabel "langString"@en ;
-    rdfs:comment "언어 태그가 붙은 문자열 값의 데이터타입입니다."@ko, "The datatype of language-tagged string values"@en .
+    rdfs:comment "언어 태그가 붙은 문자열 값들의 데이터타입입니다."@ko, "The datatype of language-tagged string values"@en .
 
 rdf:dirLangString
     rdfs:label "방향성이 있는 언어 태그가 붙은 문자열"@ko, "dirLangString"@en ;
     skos:prefLabel "방향성이 있는 언어 태그가 붙은 문자열"@ko, "directional language-tagged string"@en ;
     skos:altLabel "dirLangString"@en ;
-    rdfs:comment "언어 태그와 기본 방향('ltr' 또는 'rtl')을 포함하는, 방향성이 있는 언어 태그가 붙은 문자열 값의 데이터타입입니다."@ko, "The datatype of directional language-tagged string values, which includes a language tag and a base direction (either 'ltr' or 'rtl')"@en .
+    rdfs:comment "언어 태그와 기본 방향('ltr' 또는 'rtl' 중 어느 하나)을 포함하는, 방향성이 있는 언어 태그가 붙은 문자열 값들의 데이터타입입니다."@ko, "The datatype of directional language-tagged string values, which includes a language tag and a base direction (either 'ltr' or 'rtl')"@en .
 
 rdf:PlainLiteral
     rdfs:label "일반 리터럴"@ko, "PlainLiteral"@en ;
@@ -33,39 +33,39 @@ rdf:PlainLiteral
 rdf:type
     rdfs:label "타입"@ko, "type"@en ;
     skos:prefLabel "타입"@ko, "type"@en ;
-    rdfs:comment "주어가 클래스의 인스턴스입니다."@ko, "The subject is an instance of a class."@en .
+    rdfs:comment "주어 리소스가 목적어 클래스의 인스턴스임을 나타냅니다."@ko, "The subject is an instance of a class."@en .
 
 rdf:reifies
     rdfs:label "구체화한다"@ko, "reifies"@en ;
     skos:prefLabel "구체화한다"@ko, "reifies"@en ;
-    rdfs:comment "주어 리소스를 명제와 연결합니다."@ko, "Associates the subject resource with a proposition."@en .
+    rdfs:comment "주어 리소스를 목적어 명제와 연관시킵니다."@ko, "Associates the subject resource with a proposition."@en .
 
 rdf:Property
     rdfs:label "속성"@ko, "Property"@en ;
     skos:prefLabel "속성"@ko, "property"@en ;
     skos:altLabel "Property"@en ;
-    rdfs:comment "RDF 속성의 클래스입니다."@ko, "The class of RDF properties."@en .
+    rdfs:comment "RDF 속성들의 클래스입니다."@ko, "The class of RDF properties."@en .
 
 rdf:Statement
-    rdfs:label "문장"@ko, "Statement"@en ;
-    skos:prefLabel "문장"@ko, "statement"@en ;
+    rdfs:label "진술"@ko, "Statement"@en ;
+    skos:prefLabel "진술"@ko, "statement"@en ;
     skos:altLabel "Statement"@en ;
-    rdfs:comment "RDF 문장의 클래스입니다."@ko, "The class of RDF statements."@en .
+    rdfs:comment "RDF 진술들의 클래스입니다."@ko, "The class of RDF statements."@en .
 
 rdf:subject
     rdfs:label "주어"@ko, "subject"@en ;
     skos:prefLabel "주어"@ko, "subject"@en ;
-    rdfs:comment "주어인 RDF 문장의 주어입니다."@ko, "The subject of the subject RDF statement."@en .
+    rdfs:comment "주어인 RDF 진술의 주어를 나타냅니다."@ko, "The subject of the subject RDF statement."@en .
 
 rdf:predicate
     rdfs:label "술어"@ko, "predicate"@en ;
     skos:prefLabel "술어"@ko, "predicate"@en ;
-    rdfs:comment "주어인 RDF 문장의 술어입니다."@ko, "The predicate of the subject RDF statement."@en .
+    rdfs:comment "주어인 RDF 진술의 술어를 나타냅니다."@ko, "The predicate of the subject RDF statement."@en .
 
 rdf:object
     rdfs:label "목적어"@ko, "object"@en ;
     skos:prefLabel "목적어"@ko, "object"@en ;
-    rdfs:comment "주어인 RDF 문장의 목적어입니다."@ko, "The object of the subject RDF statement."@en .
+    rdfs:comment "주어인 RDF 진술의 목적어를 나타냅니다."@ko, "The object of the subject RDF statement."@en .
 
 rdf:Bag
     rdfs:label "백"@ko, "Bag"@en ;
@@ -88,7 +88,7 @@ rdf:Alt
 rdf:value
     rdfs:label "값"@ko, "value"@en ;
     skos:prefLabel "값"@ko, "value"@en ;
-    rdfs:comment "구조화된 값에 사용되는 관용적 속성입니다."@ko, "Idiomatic property used for structured values."@en .
+    rdfs:comment "구조화된 값들을 기술하는 데 사용되는 관용적 속성입니다."@ko, "Idiomatic property used for structured values."@en .
 
 rdf:List
     rdfs:label "목록"@ko, "List"@en ;
@@ -143,25 +143,25 @@ rdf:PropositionForm
     rdfs:label "명제 형식"@ko, "PropositionForm"@en ;
     skos:prefLabel "명제 형식"@ko, "proposition form"@en ;
     skos:altLabel "PropositionForm"@en ;
-    rdfs:comment "추상적이고 원자적인 명제 형식의 클래스입니다. RDF 1.2 Basic에서 명제를 인코딩하기 위해 예약되어 있습니다."@ko, "The class of abstract, atomic proposition forms. Reserved for encoding propositions in RDF 1.2 Basic."@en .
+    rdfs:comment "추상적이고 원자적인 명제 형식들의 클래스입니다. RDF 1.2 Basic에서 명제들을 인코딩하기 위해 예약되어 있습니다."@ko, "The class of abstract, atomic proposition forms. Reserved for encoding propositions in RDF 1.2 Basic."@en .
 
 rdf:propositionFormSubject
     rdfs:label "명제 형식의 주어"@ko, "propositionFormSubject"@en ;
     skos:prefLabel "명제 형식의 주어"@ko, "proposition form subject"@en ;
     skos:altLabel "propositionFormSubject"@en ;
-    rdfs:comment "명제 형식의 주어 구성 요소입니다. RDF 1.2 Basic에서 명제를 인코딩하기 위해 예약되어 있습니다."@ko, "The subject component of a proposition form. Reserved for encoding propositions in RDF 1.2 Basic."@en .
+    rdfs:comment "명제 형식의 주어 구성 요소입니다. RDF 1.2 Basic에서 명제들을 인코딩하기 위해 예약되어 있습니다."@ko, "The subject component of a proposition form. Reserved for encoding propositions in RDF 1.2 Basic."@en .
 
 rdf:propositionFormPredicate
     rdfs:label "명제 형식의 술어"@ko, "propositionFormPredicate"@en ;
     skos:prefLabel "명제 형식의 술어"@ko, "proposition form predicate"@en ;
     skos:altLabel "propositionFormPredicate"@en ;
-    rdfs:comment "명제 형식의 술어 구성 요소입니다. RDF 1.2 Basic에서 명제를 인코딩하기 위해 예약되어 있습니다."@ko, "The predicate component of a proposition form. Reserved for encoding propositions in RDF 1.2 Basic."@en .
+    rdfs:comment "명제 형식의 술어 구성 요소입니다. RDF 1.2 Basic에서 명제들을 인코딩하기 위해 예약되어 있습니다."@ko, "The predicate component of a proposition form. Reserved for encoding propositions in RDF 1.2 Basic."@en .
 
 rdf:propositionFormObject
     rdfs:label "명제 형식의 목적어"@ko, "propositionFormObject"@en ;
     skos:prefLabel "명제 형식의 목적어"@ko, "proposition form object"@en ;
     skos:altLabel "propositionFormObject"@en ;
-    rdfs:comment "명제 형식의 목적어 구성 요소입니다. RDF 1.2 Basic에서 명제를 인코딩하기 위해 예약되어 있습니다."@ko, "The object component of a proposition form. Reserved for encoding propositions in RDF 1.2 Basic."@en .
+    rdfs:comment "명제 형식의 목적어 구성 요소입니다. RDF 1.2 Basic에서 명제들을 인코딩하기 위해 예약되어 있습니다."@ko, "The object component of a proposition form. Reserved for encoding propositions in RDF 1.2 Basic."@en .
 
 rdf:version-1.2
     rdfs:label "1.2"@ko, "1.2"@en ;

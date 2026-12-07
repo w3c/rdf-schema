@@ -15,7 +15,7 @@ rdfs:Proposition
     rdfs:label "명제"@ko, "Proposition"@en ;
     skos:prefLabel "명제"@ko, "proposition"@en ;
     skos:altLabel "Proposition"@en ;
-    rdfs:comment "두 엔티티 사이의 관계를 설명하는 단순한 논리 표현인 명제의 클래스입니다."@ko, "The class of propositions, simple logical expressions describing a relationship between two entities."@en .
+    rdfs:comment "명제(두 엔티티 사이의 관계를 설명하는 단순한 논리 표현)들의 클래스입니다."@ko, "The class of propositions, simple logical expressions describing a relationship between two entities."@en .
 
 rdfs:Class
     rdfs:label "클래스"@ko, "Class"@en ;
@@ -38,12 +38,12 @@ rdfs:subPropertyOf
 rdfs:comment
     rdfs:label "설명"@ko, "comment"@en ;
     skos:prefLabel "설명"@ko, "comment"@en ;
-    rdfs:comment "주어 리소스에 대한 설명입니다."@ko, "A description of the subject resource."@en .
+    rdfs:comment "주어 리소스에 대한 설명을 사람이 읽을 수 있는 형태로 나타냅니다."@ko, "A description of the subject resource."@en .
 
 rdfs:label
     rdfs:label "레이블"@ko, "label"@en ;
     skos:prefLabel "레이블"@ko, "label"@en ;
-    rdfs:comment "주어에 대한 사람이 읽을 수 있는 이름입니다."@ko, "A human-readable name for the subject."@en .
+    rdfs:comment "주어 리소스의 이름을 사람이 읽을 수 있는 형태로 나타냅니다."@ko, "A human-readable name for the subject."@en .
 
 rdfs:domain
     rdfs:label "도메인"@ko, "domain"@en ;
@@ -86,9 +86,9 @@ rdfs:ContainerMembershipProperty
     rdfs:comment "RDF 컨테이너의 구성원을 나타내는 속성들(rdf:_1, rdf:_2, ...)의 클래스이며, 이들은 모두 'member'의 하위 속성입니다."@ko, "The class of container membership properties, rdf:_1, rdf:_2, ..., all of which are sub-properties of 'member'."@en .
 
 rdfs:member
-    rdfs:label "멤버"@ko, "member"@en ;
-    skos:prefLabel "멤버"@ko, "member"@en ;
-    rdfs:comment "주어 리소스의 멤버입니다."@ko, "A member of the subject resource."@en .
+    rdfs:label "~을/를 구성원으로 갖는다"@ko, "member"@en ;
+    skos:prefLabel "~을/를 구성원으로 갖는다"@ko, "member"@en ;
+    rdfs:comment "목적어가 주어 리소스의 구성원임을 나타냅니다."@ko, "A member of the subject resource."@en .
 
 rdfs:Datatype
     rdfs:label "데이터타입"@ko, "Datatype"@en ;

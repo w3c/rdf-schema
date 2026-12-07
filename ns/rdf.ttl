@@ -2,20 +2,25 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-
-<http://www.w3.org/1999/02/22-rdf-syntax-ns>
-  dcterms:subject <http://www.w3.org/1999/02/22-rdf-syntax-ns#> ;
-  dcterms:hasVersion <http://www.w3.org/1999/02/22-rdf-syntax-ns.de> ,
-    <http://www.w3.org/1999/02/22-rdf-syntax-ns.en> ,
-    <http://www.w3.org/1999/02/22-rdf-syntax-ns.fr> ,
-    <http://www.w3.org/1999/02/22-rdf-syntax-ns.pl> ,
-    <http://www.w3.org/1999/02/22-rdf-syntax-ns.sv> ,
-    <http://www.w3.org/1999/02/22-rdf-syntax-ns.zh> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <http://www.w3.org/1999/02/22-rdf-syntax-ns#> a owl:Ontology ;
 	dcterms:title "The RDF Concepts Vocabulary (RDF)" ;
 	dcterms:date "2019-12-16" ;
-	dcterms:description "This is the RDF Schema for the RDF vocabulary terms in the RDF Namespace, defined in RDF 1.1 Concepts." .
+	dcterms:description "This is the RDF Schema for the RDF vocabulary terms in the RDF Namespace, defined in RDF 1.1 Concepts." ;
+	rdfs:seeAlso <https://www.w3.org/ns/rdf/rdf-l10n.de> ,
+	  <https://www.w3.org/ns/rdf/rdf-l10n.en> ,
+	  <https://www.w3.org/ns/rdf/rdf-l10n.fr> ,
+	  <https://www.w3.org/ns/rdf/rdf-l10n.pl> ,
+	  <https://www.w3.org/ns/rdf/rdf-l10n.sv> ,
+	  <https://www.w3.org/ns/rdf/rdf-l10n.zh> .
+
+<https://www.w3.org/ns/rdf/rdf-l10n.de> dcterms:language "de"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-l10n.en> dcterms:language "en"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-l10n.fr> dcterms:language "fr"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-l10n.pl> dcterms:language "pl"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-l10n.sv> dcterms:language "sv"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-l10n.zh> dcterms:language "zh"^^xsd:language .
 
 rdf:HTML a rdfs:Datatype ;
 	rdfs:subClassOf rdfs:Literal ;

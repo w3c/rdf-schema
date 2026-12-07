@@ -4,19 +4,23 @@
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
 @prefix dcterms:   <http://purl.org/dc/terms/> .
 
-<https://w3c.github.io/rdf-schema/ns/rdf-xsd.ttl>
-  dcterms:subject <http://www.w3.org/2001/XMLSchema#> ;
-  dcterms:hasVersion <https://w3c.github.io/rdf-schema/ns/rdf-xsd.de.ttl> ,
-    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.en.ttl> ,
-    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.fr.ttl> ,
-    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.pl.ttl> ,
-    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.sv.ttl> ,
-    <https://w3c.github.io/rdf-schema/ns/rdf-xsd.zh.ttl> .
-
 <http://www.w3.org/2001/XMLSchema#> a owl:Ontology ;
   dcterms:title "RDF XSD datatypes" ;
   dcterms:date "2025-09-08" ;
-  dcterms:description "This file is a description of the XML Schema datatypes used in RDF" .
+  dcterms:description "This file is a description of the XML Schema datatypes used in RDF" ;
+  rdfs:seeAlso <https://www.w3.org/ns/rdf/rdf-xsd-l10n.de> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.en> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.fr> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.pl> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.sv> ,
+    <https://www.w3.org/ns/rdf/rdf-xsd-l10n.zh> .
+
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.de> dcterms:language "de"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.en> dcterms:language "en"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.fr> dcterms:language "fr"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.pl> dcterms:language "pl"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.sv> dcterms:language "sv"^^xsd:language .
+<https://www.w3.org/ns/rdf/rdf-xsd-l10n.zh> dcterms:language "zh"^^xsd:language .
 
 xsd:string a rdfs:Datatype ;
   rdfs:isDefinedBy <https://www.w3.org/TR/xmlschema11-2/#string> ;
